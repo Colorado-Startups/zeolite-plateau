@@ -22,7 +22,7 @@ The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewa
 | MCP endpoint | `/mcp` (Streamable HTTP) | [https://zeolite-plateau.coloradostartups.org/ai/](https://zeolite-plateau.coloradostartups.org/ai/) |
 | Project board | Board #50 | [Colorado Startups Project #50](https://github.com/orgs/Colorado-Startups/projects/50) |
 | Prism palette | Light-only Brand v6.1.0 `#71BFFF` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
-| Hero Agents | Colorado Startups keepers and Colympus teammates on `zeolite-plateau.coloradostartups.org` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v6.1.0` (Decisions 147, 152, and 153)](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0) |
+| Hero Agents | Colorado Startups keepers and Colympus teammates on `zeolite-plateau.coloradostartups.org` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v6.1.0` (Decisions 147, 152, and 153)](https://github.com/Colorado-Startups/brand/blob/v6.1.0/decisions.md) |
 | License | `CC0-1.0` | [LICENSE](LICENSE) |
 
 ## Data and site pipeline

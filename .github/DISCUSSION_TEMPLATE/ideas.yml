@@ -17,7 +17,7 @@ body:
     id: why
     attributes:
       label: Why it makes Zeolite Plateau better
-      description: Who it helps, or which gap or weakness it addresses in Southwest Colorado.
+      description: Who it helps, or which gap or weakness it addresses on the Western Slope.
     validations:
       required: true
   - type: textarea
