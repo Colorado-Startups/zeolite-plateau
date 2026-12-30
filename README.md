@@ -1,34 +1,38 @@
-# Helios Mesa
+# Zeolite Plateau
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v6.1.0/dist/crests/zeolite-plateau-512.png" alt="Zeolite Plateau crest" width="72">
 
 The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope: connecting solar, sun, energy, thermal geo-exchange networks, and clean tech founders across the Grand Valley.
 
-[![Map of Helios Mesa](https://coloradostartups.org/maps/helios-mesa.svg)](https://coloradostartups.org/regions/helios-mesa/)
+[![Map of Zeolite Plateau](https://coloradostartups.org/maps/zeolite-plateau.svg)](https://coloradostartups.org/regions/zeolite-plateau/)
+
+## Joint Open-Source Project: Water Harvester
+
+**[Colorado-Startups/water-harvester](https://github.com/Colorado-Startups/water-harvester)** is Zeolite Plateau's community project designing solar desert atmospheric water harvesters and zero-waste brine cleanup across Aqua Pod, Aqua Array, and Aqua Station.
 
 ## Region at a glance
 
 | Metric | Value | Link |
 | --- | --- | --- |
-| Footprint | 86 sq mi (0.91x Silicon Valley, 30.2 mi span, 11 roads; Mack to Palisade and Whitewater; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/helios-mesa/](https://coloradostartups.org/regions/helios-mesa/) |
-| Core cities | Grand Junction, Fruita, Palisade | [Map view](https://heliosmesa.co/map/) |
+| Footprint | 86 sq mi (0.91x Silicon Valley, 30.2 mi span, 11 roads; Mack to Palisade and Whitewater; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/zeolite-plateau/](https://coloradostartups.org/regions/zeolite-plateau/) |
+| Core cities | Grand Junction, Fruita, Palisade | [Map view](https://zeolite-plateau.coloradostartups.org/map/) |
 | Corridor and nearby | Clifton, Orchard Mesa, Redlands, Loma, Rifle, Delta, Montrose, Glenwood Springs, Parachute, Silt | [Board #50](https://github.com/orgs/Colorado-Startups/projects/50) |
-| Website | `heliosmesa.co` | [https://heliosmesa.co](https://heliosmesa.co) |
-| Site runtime | Shared `@cs/region` compiler | [website/sites/helios-mesa](https://github.com/Colorado-Startups/website/tree/main/sites/helios-mesa) |
-| MCP endpoint | `/mcp` (Streamable HTTP) | [https://heliosmesa.co/ai/](https://heliosmesa.co/ai/) |
+| Website | `zeolite-plateau.coloradostartups.org` | [https://zeolite-plateau.coloradostartups.org](https://zeolite-plateau.coloradostartups.org) |
+| Site runtime | Shared `@cs/region` compiler | [website/sites/zeolite-plateau](https://github.com/Colorado-Startups/website/tree/main/sites/zeolite-plateau) |
+| MCP endpoint | `/mcp` (Streamable HTTP) | [https://zeolite-plateau.coloradostartups.org/ai/](https://zeolite-plateau.coloradostartups.org/ai/) |
 | Project board | Board #50 | [Colorado Startups Project #50](https://github.com/orgs/Colorado-Startups/projects/50) |
-| Prism palette | Light-only Brand v5.10.0 `#71BFFF` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
-| Hero Agents | Colorado Startups keepers and Colympus teammates on `heliosmesa.co` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v5.10.0` (Decision 147)](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0) |
+| Prism palette | Light-only Brand v6.1.0 `#71BFFF` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
+| Hero Agents | Colorado Startups keepers and Colympus teammates on `zeolite-plateau.coloradostartups.org` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v6.1.0` (Decisions 147, 152, and 153)](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0) |
 | License | `CC0-1.0` | [LICENSE](LICENSE) |
 
 ## Data and site pipeline
 
 ```mermaid
 flowchart LR
-  HM["Colorado-Startups/helios-mesa<br/>Doctrine &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/helios-mesa/"]
+  HM["Colorado-Startups/zeolite-plateau<br/>Doctrine &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/zeolite-plateau/"]
   Hubs["6 Data Hubs + D1"] --> Web
   Web --> CI["deploy-gate + Workers"]
-  CI --> SITE["heliosmesa.co + /mcp"]
+  CI --> SITE["zeolite-plateau.coloradostartups.org + /mcp"]
 ```
 
 ## Contributing and governance

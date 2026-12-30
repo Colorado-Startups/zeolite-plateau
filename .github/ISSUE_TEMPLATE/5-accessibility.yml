@@ -1,5 +1,5 @@
 name: Accessibility problem
-description: Something on heliosmesa.co is hard to see, hear, read or use.
+description: Something on zeolite-plateau.coloradostartups.org is hard to see, hear, read or use.
 title: "[a11y] "
 labels: ["accessibility"]
 type: Task
@@ -8,7 +8,7 @@ body:
     id: page
     attributes:
       label: Page
-      placeholder: https://heliosmesa.co/
+      placeholder: https://zeolite-plateau.coloradostartups.org/
     validations: { required: true }
   - type: textarea
     id: problem

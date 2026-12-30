@@ -2,16 +2,16 @@
 
 | Report | Where |
 | --- | --- |
-| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/helios-mesa/security/advisories/new) |
+| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/zeolite-plateau/security/advisories/new) |
 | Email | info@coloradostartups.org |
-| Machine-readable | [`/.well-known/security.txt`](https://heliosmesa.co/.well-known/security.txt) (RFC 9116) |
+| Machine-readable | [`/.well-known/security.txt`](https://zeolite-plateau.coloradostartups.org/.well-known/security.txt) (RFC 9116) |
 | Never | A public issue |
 
 No bounty. Acknowledgement within seven days is the goal.
 
 ## Risks
 
-Helios Mesa (`Colorado-Startups/helios-mesa`) is public documentation and region data (`heliosmesa.co`, built from `Colorado-Startups/website`): no user accounts, data-storing forms, or user credentials in normal operation.
+Zeolite Plateau (`Colorado-Startups/zeolite-plateau`) is public documentation and region data (`zeolite-plateau.coloradostartups.org`, built from `Colorado-Startups/website`): no user accounts, data-storing forms, or user credentials in normal operation.
 
 | Realistic risk, in order | Guard |
 | --- | --- |

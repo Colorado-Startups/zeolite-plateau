@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Ask a question or share an idea
-    url: https://github.com/Colorado-Startups/helios-mesa/discussions
+    url: https://github.com/Colorado-Startups/zeolite-plateau/discussions
     about: Questions and early ideas go to Discussions, not issues.
   - name: Report a vulnerability
-    url: https://github.com/Colorado-Startups/helios-mesa/security/advisories/new
+    url: https://github.com/Colorado-Startups/zeolite-plateau/security/advisories/new
     about: Report security issues privately, never in a public issue.

@@ -10,13 +10,13 @@ body:
     id: idea
     attributes:
       label: The idea
-      description: What would change in the region data, heliosmesa.co, /mcp, or the tooling?
+      description: What would change in the region data, zeolite-plateau.coloradostartups.org, /mcp, or the tooling?
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why it makes Helios Mesa better
+      label: Why it makes Zeolite Plateau better
       description: Who it helps, or which gap or weakness it addresses in Southwest Colorado.
     validations:
       required: true
