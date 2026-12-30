@@ -7,14 +7,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this when a fact or number on heliosmesa.co or in the repo data
+        Use this when a fact or number on zeolite-plateau.coloradostartups.org or in the repo data
         needs correction or a verified public source.
   - type: input
     id: location
     attributes:
       label: Page or file
-      description: The page URL on heliosmesa.co or file path in this repository.
-      placeholder: https://heliosmesa.co/
+      description: The page URL on zeolite-plateau.coloradostartups.org or file path in this repository.
+      placeholder: https://zeolite-plateau.coloradostartups.org/
     validations: { required: true }
   - type: dropdown
     id: new-status

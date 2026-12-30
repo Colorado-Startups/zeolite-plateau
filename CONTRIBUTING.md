@@ -8,10 +8,10 @@ flowchart LR
   K -- red --> C
   K -- green --> R["A maintainer reads the whole diff"]
   R --> M["Squash merge"]
-  M --> W["Deploy heliosmesa.co"]
+  M --> W["Deploy zeolite-plateau.coloradostartups.org"]
 ```
 
-Helios Mesa is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
+Zeolite Plateau is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
 
 ## Ways to help
 
@@ -38,4 +38,4 @@ Issues labelled `good first issue` are a good place to start.
 
 ## Who decides
 
-Paul (`@paul-co-startups`), founder of Colorado Startups, sets the product and the vision. The maintainers review and merge. A pull request merges when the required checks (`ci / ci-ok` and `DCO`) pass and a maintainer has read the whole diff. Disagreement goes to a [Discussion](https://github.com/Colorado-Startups/helios-mesa/discussions), and Paul makes the final call on product and vision.
+Paul (`@paul-co-startups`), founder of Colorado Startups, sets the product and the vision. The maintainers review and merge. A pull request merges when the required checks (`ci / ci-ok` and `DCO`) pass and a maintainer has read the whole diff. Disagreement goes to a [Discussion](https://github.com/Colorado-Startups/zeolite-plateau/discussions), and Paul makes the final call on product and vision.

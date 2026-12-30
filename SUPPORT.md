@@ -1,6 +1,6 @@
 # Support
 
-Helios Mesa is the Colorado Startups region for Grand Junction, Fruita, Palisade, Florida Mesa, Pagosa Springs and Southwest Colorado, and the substance and anchors repo for [heliosmesa.co](https://heliosmesa.co) (the site and `/mcp` endpoint build from `Colorado-Startups/website`). Help here covers region data, anchors, and tooling.
+Zeolite Plateau is the Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope, and the substance and anchors repo for [zeolite-plateau.coloradostartups.org](https://zeolite-plateau.coloradostartups.org) (the site and `/mcp` endpoint build from `Colorado-Startups/website`). Help here covers region data, anchors, and tooling.
 
 ```mermaid
 flowchart LR
@@ -12,8 +12,8 @@ flowchart LR
 
 | You have | Go to |
 | --- | --- |
-| A question | [Discussions](https://github.com/Colorado-Startups/helios-mesa/discussions), in Q&A |
-| An idea | [Discussions](https://github.com/Colorado-Startups/helios-mesa/discussions), in Ideas |
+| A question | [Discussions](https://github.com/Colorado-Startups/zeolite-plateau/discussions), in Q&A |
+| An idea | [Discussions](https://github.com/Colorado-Startups/zeolite-plateau/discussions), in Ideas |
 | A claim that is wrong or now verifiable | The **Claim correction** issue form. Bring the source |
 | An organisation that belongs on the map | The **Add your organisation** issue form, with a public source |
 | A page that is hard to see, hear, read or use | The **Accessibility problem** issue form |

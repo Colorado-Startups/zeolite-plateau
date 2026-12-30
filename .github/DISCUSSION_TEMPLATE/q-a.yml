@@ -4,7 +4,7 @@ body:
     id: question
     attributes:
       label: Your question
-      description: About Helios Mesa, heliosmesa.co, /mcp, or how to contribute.
+      description: About Zeolite Plateau, zeolite-plateau.coloradostartups.org, /mcp, or how to contribute.
     validations:
       required: true
   - type: textarea

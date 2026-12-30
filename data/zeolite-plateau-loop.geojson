@@ -3,10 +3,10 @@
   "features": [
     {
       "type": "Feature",
-      "id": "helios-mesa",
+      "id": "zeolite-plateau",
       "properties": {
-        "id": "helios-mesa",
-        "name": "Helios Mesa",
+        "id": "zeolite-plateau",
+        "name": "Zeolite Plateau",
         "cities": [
           "Grand Junction",
           "Fruita",

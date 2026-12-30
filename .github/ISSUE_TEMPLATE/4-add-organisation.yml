@@ -1,5 +1,5 @@
 name: Add your organisation
-description: Put a startup, company, university, lab, institution, or community group on the Helios Mesa map.
+description: Put a startup, company, university, lab, institution, or community group on the Zeolite Plateau map.
 title: "[org] "
 labels: ["data"]
 type: Task
@@ -7,14 +7,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Each organisation on heliosmesa.co needs one public source that says
-        what it does and where in Southwest Colorado it operates. A maintainer
+        Each organisation on zeolite-plateau.coloradostartups.org needs one public source that says
+        what it does and where on the Western Slope it operates. A maintainer
         checks the source before it goes live.
   - type: input
     id: name
     attributes:
       label: Organisation name
-      placeholder: Example San Juan Ventures
+      placeholder: Example Grand Valley Labs
     validations: { required: true }
   - type: dropdown
     id: kind
@@ -30,15 +30,19 @@ body:
     attributes:
       label: City or town
       options:
-        - Durango
-        - Bayfield
-        - Ignacio
-        - Pagosa Springs
-        - Cortez
-        - Telluride
-        - Silverton
-        - Ouray
-        - La Plata County
+        - Grand Junction
+        - Fruita
+        - Palisade
+        - Clifton
+        - Orchard Mesa
+        - Redlands
+        - Loma
+        - Rifle
+        - Delta
+        - Montrose
+        - Glenwood Springs
+        - Parachute
+        - Silt
         - Other (say which in the fact below)
     validations: { required: true }
   - type: input

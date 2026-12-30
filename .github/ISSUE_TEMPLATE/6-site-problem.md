@@ -1,6 +1,6 @@
 ---
 name: Site or MCP problem
-about: A page on heliosmesa.co, or a tool of its /mcp server, is broken or shows something wrong.
+about: A page on zeolite-plateau.coloradostartups.org, or a tool of its /mcp server, is broken or shows something wrong.
 title: "[site] "
 labels: ["site"]
 ---
